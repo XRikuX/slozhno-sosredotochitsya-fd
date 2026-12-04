@@ -148,6 +148,7 @@
 
 .card {
   display: grid;
+  grid-template-rows: min-content 1fr;
   gap: 10px;
 }
 
@@ -205,11 +206,6 @@
 }
 
 @media (width >= 768px) {
-  :root {
-    --main-padding: 20px;
-    --section-gap: 80px;
-  }
-
   .header {
     min-height: 1024px;
   }
@@ -228,10 +224,7 @@
   }
 
   .section_why,
-  .section_how {
-    grid-template-columns: 1fr 2fr;
-  }
-
+  .section_how,
   .section_causes {
     grid-template-columns: 1fr 2fr;
   }
@@ -289,10 +282,7 @@
   }
 
   .section_why,
-  .section_how {
-    grid-template-columns: 315px 1fr;
-  }
-
+  .section_how,
   .section_causes {
     grid-template-columns: 315px 1fr;
   }
